@@ -1,0 +1,17 @@
+{
+  "name": "estack",
+  "owner": { "name": "estack" },
+  "metadata": {
+    "description": "One flow for every software job, from a throwaway spike to a production system.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "estack",
+      "source": "./plugin",
+      "description": "77 skills, hooks and agents covering discovery, design, build, verification, review and shipping.",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}
