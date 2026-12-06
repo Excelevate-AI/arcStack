@@ -14,4 +14,4 @@ metadata:
 4. **Score each** 1 to 5 on: frequency, pain, who pays, how reachable the people are, and how well the owner understands them. Show the table.
 5. **Recommend one to three** to frame next, and say what evidence is missing for each.
 
-Rules: do not propose solutions here. Do not invent examples; mark any guess as a guess. Output to `docs/estack/discover/problems.md`.
+Rules: do not propose solutions here. Do not invent examples; mark any guess as a guess. Output to `docs/arcstack/discover/problems.md`.

@@ -1,4 +1,4 @@
-# estack
+# arcStack
 
 A Claude Code plugin: one flow for every software job. Source of the installable plugin is `plugin/`.
 
@@ -17,7 +17,7 @@ A Claude Code plugin: one flow for every software job. Source of the installable
 ## Where to look
 | To change | Read |
 |---|---|
-| The router, sizes, jobs | `plugin/skills/estack/SKILL.md`, `plugin/skills/estack/playbooks/` |
-| Safety | `docs/safety.md`, `plugin/skills/estack/references/permissions.md`, `docs/hooks.md` |
+| The router, sizes, jobs | `plugin/skills/arcstack/SKILL.md`, `plugin/skills/arcstack/playbooks/` |
+| Safety | `docs/safety.md`, `plugin/skills/arcstack/references/permissions.md`, `docs/hooks.md` |
 | A skill | `docs/writing-a-skill.md`, `plugin/skills/<name>/SKILL.md` |
 | Routing quality | `evals/README.md`, `evals/routing.json` |

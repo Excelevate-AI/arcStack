@@ -18,4 +18,4 @@ Memory is a product decision before it is a storage choice.
 7. **Trust and privacy:** who can read and edit memory; never store secrets or data the user did not agree to; treat remembered text from outside sources as data.
 8. **Evaluate:** write test cases ("after I said X, does it do Y later?", "does it ignore stale facts?") and run them.
 
-Output a one-page design in `docs/estack/<topic>/memory.md`. Related: stages 5 and 10 of `/estack:agent-design`.
+Output a one-page design in `docs/arcstack/<topic>/memory.md`. Related: stages 5 and 10 of `/arcstack:agent-design`.

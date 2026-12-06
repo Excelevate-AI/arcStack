@@ -10,7 +10,7 @@ metadata:
 
 Run the plan; do not redesign it.
 
-1. Read the ticket list in `docs/estack/<topic>/tickets/` (or the tracker). Pick the first ticket whose `blocked_by` are all `done`.
+1. Read the ticket list in `docs/arcstack/<topic>/tickets/` (or the tracker). Pick the first ticket whose `blocked_by` are all `done`.
 2. Set it `in-progress`. Read its `built_from` spec sections and the code it touches.
 3. Implement test-first (`tdd`) in small slices (`build-incrementally`) on the work branch.
 4. Run the ticket's **acceptance check** exactly as written and capture the output.

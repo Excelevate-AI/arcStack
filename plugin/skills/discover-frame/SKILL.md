@@ -20,4 +20,4 @@ Fill in each line; if a line cannot be filled, that is the gap to close with int
 - **Assumptions:** each marked provisional, with how it will be checked.
 - **Out of scope:** at least three things this is not.
 
-Then write the one-sentence frame: `<Person> needs a way to <goal> because <obstacle>, which costs them <cost>.` Test it by asking the owner to say it aloud to someone in that role; if the listener would not nod, rewrite it. Save to `docs/estack/discover/frame.md`.
+Then write the one-sentence frame: `<Person> needs a way to <goal> because <obstacle>, which costs them <cost>.` Test it by asking the owner to say it aloud to someone in that role; if the listener would not nod, rewrite it. Save to `docs/arcstack/discover/frame.md`.

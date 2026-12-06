@@ -33,7 +33,7 @@ export function validateSkills() {
     if (inv !== 'true') { modelCount++; modelChars += d.length; }
 
     const lines = s.text.split('\n').length;
-    const max = s.name === 'estack' ? LIMITS.routerLines : LIMITS.lines;
+    const max = s.name === 'arcstack' ? LIMITS.routerLines : LIMITS.lines;
     if (lines > max) errors.push(`${at}: SKILL.md is ${lines} lines (max ${max})`);
 
     // Referenced plugin files must exist.
@@ -44,14 +44,14 @@ export function validateSkills() {
       if (!existsSync(path.join(base, rel))) errors.push(`${at}: referenced file does not exist: ${m[0]}`);
     }
     // Slash references must name a real skill or command.
-    for (const m of s.text.matchAll(/\/estack:([a-z][a-z0-9-]*)/g)) {
-      if (!names.has(m[1]) && !COMMANDS.includes(m[1])) errors.push(`${at}: /estack:${m[1]} is not a skill or command`);
+    for (const m of s.text.matchAll(/\/arcstack:([a-z][a-z0-9-]*)/g)) {
+      if (!names.has(m[1]) && !COMMANDS.includes(m[1])) errors.push(`${at}: /arcstack:${m[1]} is not a skill or command`);
     }
     // A model-invoked skill never chains into a user-invoked one; it tells the user to run it.
-    if (inv !== 'true' && s.name !== 'estack') {
+    if (inv !== 'true' && s.name !== 'arcstack') {
       for (const line of s.body.split('\n')) {
         for (const m of line.matchAll(/`([a-z][a-z0-9-]+)`/g)) {
-          if (userInvoked.has(m[1])) errors.push(`${at}: names user-invoked skill \`${m[1]}\`; write "/estack:${m[1]}" and tell the user to run it`);
+          if (userInvoked.has(m[1])) errors.push(`${at}: names user-invoked skill \`${m[1]}\`; write "/arcstack:${m[1]}" and tell the user to run it`);
         }
       }
     }

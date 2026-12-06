@@ -13,7 +13,7 @@ metadata:
 2. **Map dependencies:** what must exist before what.
 3. **Cut vertical slices**, each a thin path through every layer that works end to end and can be demonstrated. Never "all the database, then all the API".
 4. **Order for learning:** the riskiest or most uncertain slice first; foundation (scaffold, env, verification) before features.
-5. **Write each ticket** to `docs/estack/<topic>/tickets/NN-slug.md` (or the tracker):
+5. **Write each ticket** to `docs/arcstack/<topic>/tickets/NN-slug.md` (or the tracker):
    ```
    ---
    schema_version: 1

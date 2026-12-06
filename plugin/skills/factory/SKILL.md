@@ -26,7 +26,7 @@ An assembly line with independent checking. The maker never marks its own work d
 
 ## Rules
 - Each agent has the narrowest permissions it needs.
-- Every step is logged in `.estack/runs/<id>/log.jsonl` and decisions in `decision-log`.
+- Every step is logged in `.arcstack/runs/<id>/log.jsonl` and decisions in `decision-log`.
 - Limits come from `run-limits`; start a run with `playbooks/autonomous.md`.
 - Tickets from untrusted authors wait for the owner.
 - Never run discovery here; it needs people.

@@ -7,7 +7,7 @@ Three tiers. The `guard` hook enforces what a hook can; the rest is your discipl
 - Edit files in the workspace, create and switch work branches, commit on a work branch.
 - Push the **work branch** (never the default branch).
 - Create issues or tickets in the project's own configured tracker or local files.
-- Open a **draft** PR from the work branch: Spike never; Feature only if the owner asked; Product once the plan gate has passed. The owner can make this ask-first in `/estack:setup`.
+- Open a **draft** PR from the work branch: Spike never; Feature only if the owner asked; Product once the plan gate has passed. The owner can make this ask-first in `/arcstack:setup`.
 - Run the project's own check, test, build and lint commands.
 
 ## Ask first (every size, including Autonomous)

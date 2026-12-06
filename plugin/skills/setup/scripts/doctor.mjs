@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Reports what estack can rely on in this environment. Read-only; installs nothing.
+// Reports what arcstack can rely on in this environment. Read-only; installs nothing.
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -29,7 +29,7 @@ const py = run('python3', ['--version']);
 add('python3', !!py, py || 'not found (optional)', 'some scripts');
 const jq = run('jq', ['--version']);
 add('jq', !!jq, jq || 'not found (optional)', 'shell helpers');
-for (const f of ['AGENTS.md', 'CLAUDE.md', 'docs/estack/recipe.json', '.estack/config.json']) {
+for (const f of ['AGENTS.md', 'CLAUDE.md', 'docs/arcstack/recipe.json', '.arcstack/config.json']) {
   add(f, existsSync(path.join(process.cwd(), f)), existsSync(path.join(process.cwd(), f)) ? 'present' : 'missing', 'setup');
 }
 const width = Math.max(...rows.map((r) => r.name.length));

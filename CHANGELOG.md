@@ -4,7 +4,7 @@
 
 First release.
 
-- Router skill `estack` with eleven job types, three sizes and an Autonomous mode.
+- Router skill `arcstack` with eleven job types, three sizes and an Autonomous mode.
 - 77 skills across discovery, alignment, definition, design, build, verification, review, shipping and learning.
 - `guard` and `run-limits` hooks, with unit tests.
 - Eleven review and worker agents, five commands, six shared checklists.

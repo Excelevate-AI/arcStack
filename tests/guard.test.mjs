@@ -69,12 +69,12 @@ test('protects secrets', () => {
 });
 
 test('asks before editing protected paths', () => {
-  for (const p of ['/work/repo/.claude/settings.json', '/work/repo/.claude/settings.local.json', '/work/repo/.estack/config.json', '/work/repo/plugin/hooks/guard.mjs', '/work/repo/plugin/hooks/hooks.json']) {
+  for (const p of ['/work/repo/.claude/settings.json', '/work/repo/.claude/settings.local.json', '/work/repo/.arcstack/config.json', '/work/repo/plugin/hooks/guard.mjs', '/work/repo/plugin/hooks/hooks.json']) {
     assert.equal(file('Edit', p).decision, 'ask', p);
   }
   assert.equal(file('Read', '/work/repo/.claude/settings.json').decision, 'allow');
   assert.equal(bash('echo {} > .claude/settings.json').decision, 'ask');
-  assert.equal(bash('sed -i s/a/b/ .estack/config.json').decision, 'ask');
+  assert.equal(bash('sed -i s/a/b/ .arcstack/config.json').decision, 'ask');
   assert.equal(bash('cat .claude/settings.json').decision, 'allow');
 });
 

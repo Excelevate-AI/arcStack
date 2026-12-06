@@ -8,7 +8,7 @@ import path from 'node:path';
 const script = path.resolve('plugin/skills/discover-evidence/scripts/check-quotes.mjs');
 
 function setup(notes, writeup) {
-  const dir = mkdtempSync(path.join(tmpdir(), 'estack-q-'));
+  const dir = mkdtempSync(path.join(tmpdir(), 'arcstack-q-'));
   mkdirSync(path.join(dir, 'notes'));
   writeFileSync(path.join(dir, 'notes', 'p1.md'), notes);
   writeFileSync(path.join(dir, 'w.md'), writeup);

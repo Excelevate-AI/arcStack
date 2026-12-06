@@ -32,7 +32,7 @@ test('the shipped plugin obeys the policy', () => {
 });
 
 test('policy flags an ungated dangerous command', () => {
-  const dir = mkdtempSync(path.join(tmpdir(), 'estack-pol-'));
+  const dir = mkdtempSync(path.join(tmpdir(), 'arcstack-pol-'));
   const bad = path.join(dir, 'bad.md');
   const good = path.join(dir, 'good.md');
   writeFileSync(bad, 'Run `gh pr merge 5` when green.\n');

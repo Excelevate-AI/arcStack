@@ -10,7 +10,7 @@ dir="$root/../$(basename "$root")-wt-${branch//\//-}"
 git fetch origin "$base" --quiet || echo "warning: could not fetch origin/$base; using the local ref"
 git worktree add -b "$branch" "$dir" "origin/$base" 2>/dev/null || git worktree add "$dir" "$base" -b "$branch"
 
-recipe="$root/docs/estack/recipe.json"
+recipe="$root/docs/arcstack/recipe.json"
 getkey() { [ -f "$recipe" ] && node -e "const r=require('$recipe');const v=r[process.argv[1]];console.log(Array.isArray(v)?v.join('\n'):(v||''))" "$1" || true; }
 
 # Copy env files only if they are ignored by git, so secrets never become tracked by accident.

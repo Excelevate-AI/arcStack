@@ -11,8 +11,8 @@ metadata:
 Write what will be built, before building it. The spec is the contract the plan and tests come from.
 
 ## Process
-1. Read the brief, the context docs and the code it touches. Run `/estack:grill` first if the goal is unclear.
-2. Write `docs/estack/<topic>/spec.md` with `built_from` frontmatter (see `references/artifacts.md`) and these sections:
+1. Read the brief, the context docs and the code it touches. Run `/arcstack:grill` first if the goal is unclear.
+2. Write `docs/arcstack/<topic>/spec.md` with `built_from` frontmatter (see `references/artifacts.md`) and these sections:
    - **Objective:** the problem, the person, the success measures.
    - **Users and flows:** step by step, including failures.
    - **Scope:** in, out, and later.

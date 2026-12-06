@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { startRun, stopRun, tick, readState } from '../plugin/hooks/run-state.mjs';
 
-const tmp = () => mkdtempSync(path.join(tmpdir(), 'estack-run-'));
+const tmp = () => mkdtempSync(path.join(tmpdir(), 'arcstack-run-'));
 
 test('inactive when no run is started', () => {
   const dir = tmp();
@@ -46,5 +46,5 @@ test('stop removes the state', () => {
   assert.ok(readState(dir).active);
   stopRun(dir);
   assert.equal(readState(dir), null);
-  assert.equal(existsSync(path.join(dir, '.estack', 'run.json')), false);
+  assert.equal(existsSync(path.join(dir, '.arcstack', 'run.json')), false);
 });

@@ -12,7 +12,7 @@ Runs on `Bash`, `Read`, `Edit`, `Write` and `MultiEdit`. It makes no network cal
 | **ask** (the host prompts you) | `gh pr merge`; merging into the default branch; commenting on or closing issues and PRs; unpinned `npx --yes` and `pip install`; global npm installs; deployments; sending messages; recursive deletes outside the working tree; editing protected paths |
 | **allow** | Everything else, including pushing a work branch |
 
-Protected paths always include `.claude/settings*.json`, `.estack/config.json`, `.estack/run.json` and the hook files, so the agent cannot switch the guard off without asking you. Add your own in `.estack/config.json`:
+Protected paths always include `.claude/settings*.json`, `.arcstack/config.json`, `.arcstack/run.json` and the hook files, so the agent cannot switch the guard off without asking you. Add your own in `.arcstack/config.json`:
 
 ```json
 { "guard": { "protected_paths": ["vendor/ui/"], "secret_patterns": ["\\.vault$"], "default_branches": ["release"] } }
@@ -22,7 +22,7 @@ Quoted text is ignored, so a commit message that mentions `sudo` does not trip i
 
 ## run-limits
 
-Inert unless `.estack/run.json` marks an active run. Start one with:
+Inert unless `.arcstack/run.json` marks an active run. Start one with:
 
 ```bash
 node plugin/hooks/run-state.mjs start --mode autonomous --max-iterations 200 --max-minutes 120 --max-repeat 3
@@ -34,4 +34,4 @@ At a cap it blocks further tool calls with a message telling the agent to stop a
 
 ## Disabling
 
-Remove the hook entries from `plugin/hooks/hooks.json` in a local copy, or uninstall the plugin. Turning the router off (`/estack off`) does not turn the guard off.
+Remove the hook entries from `plugin/hooks/hooks.json` in a local copy, or uninstall the plugin. Turning the router off (`/arcstack off`) does not turn the guard off.

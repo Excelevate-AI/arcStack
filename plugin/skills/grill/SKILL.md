@@ -22,14 +22,14 @@ Find out what the owner means, and why, before anything is built. Ask like a sha
 2. **Knowns, Unknowns, Assumptions.** List each; mark assumptions provisional.
 3. **Converse.** For the biggest unknown, optionally get a second opinion from a fresh sub-agent or another model and compare where they agree and differ.
 4. **Resolve** each unknown into a decision with a reason, or park it with an owner.
-5. **Commit** the results to the decision log or `docs/estack/<topic>/spec.md`.
+5. **Commit** the results to the decision log or `docs/arcstack/<topic>/spec.md`.
 Answer at three levels: what it does, how it is organised, what happens when it fails.
 
 ## Play back
 Every few answers, say the shape back in 150 words and ask what is wrong or missing. Anything you filled in yourself is labelled "my proposal".
 
 ## Compile exit
-When enough is clear, write the brief: **goal, constraints, definition of done**, plus open assumptions. Offer to hand it to a fresh session with `/estack:handoff` so implementation starts with clean context.
+When enough is clear, write the brief: **goal, constraints, definition of done**, plus open assumptions. Offer to hand it to a fresh session with `/arcstack:handoff` so implementation starts with clean context.
 
 ## Done when
 The owner has said the playback is right, and the brief is written down.

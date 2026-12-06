@@ -18,6 +18,6 @@ Constraints stop good ideas from breaking things nobody mentioned.
    - **Budget:** numbers (p95 under 300 ms, bundle under 200 KB, cost under $X per user).
 3. **Make each checkable:** how would a reviewer or a test notice a violation?
 4. **Find conflicts** between constraints and with the goal, and resolve them with the owner now.
-5. Save to `docs/estack/<topic>/constraints.md` and link it from the spec.
+5. Save to `docs/arcstack/<topic>/constraints.md` and link it from the spec.
 
 Constraints the owner states in conversation are pinned: restate them at every stage boundary so they survive long sessions.

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// estack guard: a PreToolUse hook that blocks or asks before the riskiest actions.
+// arcstack guard: a PreToolUse hook that blocks or asks before the riskiest actions.
 // It is a regex-level backstop, not a sandbox. See docs/safety.md.
 //
 // Decisions:  allow (exit 0, no output)
@@ -27,7 +27,7 @@ const SECRET_PATH = [
 
 const PROTECTED_PATH = [
   /(^|\/)\.claude\/settings(\.local)?\.json$/,
-  /(^|\/)\.estack\/(config|run)\.json$/,
+  /(^|\/)\.arcstack\/(config|run)\.json$/,
   /(^|\/)hooks\/(guard|run-limits|run-state)\.mjs$/,
   /(^|\/)hooks\/hooks\.json$/,
 ];
@@ -96,7 +96,7 @@ function git(args, cwd) {
 }
 
 export function loadConfig(cwd) {
-  const file = path.join(cwd, '.estack', 'config.json');
+  const file = path.join(cwd, '.arcstack', 'config.json');
   try {
     if (existsSync(file)) return JSON.parse(readFileSync(file, 'utf8')).guard || {};
   } catch {
@@ -144,8 +144,8 @@ export function evaluate(input, ctx = {}) {
 
   if (tool === 'Read' || tool === 'Edit' || tool === 'Write' || tool === 'MultiEdit') {
     const p = ti.file_path || ti.path || '';
-    if (isSecret(p)) return { decision: 'deny', reason: `estack guard: ${p} looks like a secrets file. Use .env.example or ask the owner to provide the value.` };
-    if (tool !== 'Read' && isProtected(p)) return { decision: 'ask', reason: `estack guard: ${p} is a protected path (settings, hooks or estack config). Approve only if the owner asked for this change.` };
+    if (isSecret(p)) return { decision: 'deny', reason: `arcstack guard: ${p} looks like a secrets file. Use .env.example or ask the owner to provide the value.` };
+    if (tool !== 'Read' && isProtected(p)) return { decision: 'ask', reason: `arcstack guard: ${p} is a protected path (settings, hooks or arcstack config). Approve only if the owner asked for this change.` };
     return { decision: 'allow' };
   }
 
@@ -154,29 +154,29 @@ export function evaluate(input, ctx = {}) {
   if (!cmd.trim()) return { decision: 'allow' };
 
   for (const text of variants(cmd)) {
-    for (const [re, why] of DENY_RULES) if (re.test(text)) return { decision: 'deny', reason: `estack guard: blocked (${why}). This is on the never-list in references/permissions.md; only the owner can do it.` };
+    for (const [re, why] of DENY_RULES) if (re.test(text)) return { decision: 'deny', reason: `arcstack guard: blocked (${why}). This is on the never-list in references/permissions.md; only the owner can do it.` };
   }
 
   const target = pushTarget(stripQuotes(cmd), full);
-  if (target) return { decision: 'deny', reason: `estack guard: blocked (pushing to the default branch "${target}"). Push a work branch and open a PR instead.` };
+  if (target) return { decision: 'deny', reason: `arcstack guard: blocked (pushing to the default branch "${target}"). Push a work branch and open a PR instead.` };
 
   const tokens = stripQuotes(cmd).split(/[\s=]+/).map((t) => t.replace(/^['"]|['"]$/g, ''));
-  if (READ_VERBS.test(cmd) && tokens.some((t) => t && isSecret(t))) return { decision: 'deny', reason: 'estack guard: blocked (reading a secrets file from the shell).' };
-  if (WRITE_VERBS.test(stripQuotes(cmd)) && tokens.some((t) => t && isProtected(t))) return { decision: 'ask', reason: 'estack guard: this command changes a protected path (settings, hooks or estack config). Approve only if the owner asked.' };
+  if (READ_VERBS.test(cmd) && tokens.some((t) => t && isSecret(t))) return { decision: 'deny', reason: 'arcstack guard: blocked (reading a secrets file from the shell).' };
+  if (WRITE_VERBS.test(stripQuotes(cmd)) && tokens.some((t) => t && isProtected(t))) return { decision: 'ask', reason: 'arcstack guard: this command changes a protected path (settings, hooks or arcstack config). Approve only if the owner asked.' };
 
   if (/\bgit\s+merge\b/.test(stripQuotes(cmd))) {
     const cur = full.currentBranch();
-    if (cur && new Set([...DEFAULT_BRANCHES, ...full.defaultBranches]).has(cur)) return { decision: 'ask', reason: `estack guard: merging into the default branch "${cur}".` };
+    if (cur && new Set([...DEFAULT_BRANCHES, ...full.defaultBranches]).has(cur)) return { decision: 'ask', reason: `arcstack guard: merging into the default branch "${cur}".` };
   }
 
   const rm = stripQuotes(cmd).match(/\brm\s+-[a-zA-Z]*[rR][a-zA-Z]*\s+([^;&|]+)/);
   if (rm) {
     const outside = rm[1].trim().split(/\s+/).filter((a) => (a.startsWith('/') && !a.startsWith(cwd.endsWith('/') ? cwd : cwd + '/')) || a.startsWith('../'));
-    if (outside.length) return { decision: 'ask', reason: `estack guard: recursive delete outside the working tree (${outside.join(', ')}).` };
+    if (outside.length) return { decision: 'ask', reason: `arcstack guard: recursive delete outside the working tree (${outside.join(', ')}).` };
   }
 
   for (const text of variants(cmd)) {
-    for (const [re, why] of ASK_RULES) if (re.test(text)) return { decision: 'ask', reason: `estack guard: ${why} needs the owner's approval.` };
+    for (const [re, why] of ASK_RULES) if (re.test(text)) return { decision: 'ask', reason: `arcstack guard: ${why} needs the owner's approval.` };
   }
   return { decision: 'allow' };
 }
@@ -186,14 +186,14 @@ function main() {
   try {
     input = JSON.parse(readFileSync(0, 'utf8') || '{}');
   } catch {
-    process.stderr.write('estack guard: could not read the hook input, so the action is blocked.\n');
+    process.stderr.write('arcstack guard: could not read the hook input, so the action is blocked.\n');
     process.exit(2);
   }
   let result;
   try {
     result = evaluate(input);
   } catch (e) {
-    process.stderr.write(`estack guard: internal error (${e.message}); the action is blocked.\n`);
+    process.stderr.write(`arcstack guard: internal error (${e.message}); the action is blocked.\n`);
     process.exit(2);
   }
   if (result.decision === 'deny') {

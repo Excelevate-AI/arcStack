@@ -11,7 +11,7 @@ metadata:
 Agents are only as autonomous as their ability to verify. This skill builds that ability for *this* project.
 
 ## Create it
-Write `.claude/skills/verify-<project>/SKILL.md` (a project skill, committed) with these sections, each a runnable command or recipe, taken from `docs/estack/recipe.json`:
+Write `.claude/skills/verify-<project>/SKILL.md` (a project skill, committed) with these sections, each a runnable command or recipe, taken from `docs/arcstack/recipe.json`:
 1. **Launch:** start the app or service in a known state (ports, seed data, env). Wait for readiness.
 2. **Doctor:** check preconditions (ports free, env files, dependencies, services up) and say what is wrong.
 3. **Drive:** exercise the real behaviour like a user: browser steps, HTTP calls, CLI invocations. For sign-in, use a verified test account from a git-ignored env file.

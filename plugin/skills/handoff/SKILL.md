@@ -10,7 +10,7 @@ metadata:
 
 Write for someone with no memory of this session.
 
-Save to `docs/estack/<topic>/handoff.md` (or `.estack/handoff.md` if it should not be committed):
+Save to `docs/arcstack/<topic>/handoff.md` (or `.arcstack/handoff.md` if it should not be committed):
 
 1. **Brief:** goal, constraints, definition of done.
 2. **State:** branch, last commit, what is finished and verified, what is in progress, what is untouched. Include the command that shows the current status.

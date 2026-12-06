@@ -20,4 +20,4 @@ Score each area 1 to 5 with one line of evidence. A score without evidence is a 
 | Team fit | Does the owner have the skills, time and appetite? |
 | Risk | Legal, platform, technical, timing. What kills it? |
 
-Output the table, the three largest unknowns, the single experiment to run next, and a verdict: **pursue**, **test first**, **reshape**, or **stop**. State your confidence and what would change it. Do not flatter. Save to `docs/estack/discover/venture.md`.
+Output the table, the three largest unknowns, the single experiment to run next, and a verdict: **pursue**, **test first**, **reshape**, or **stop**. State your confidence and what would change it. Do not flatter. Save to `docs/arcstack/discover/venture.md`.

@@ -14,6 +14,6 @@ metadata:
 4. **Where did the agent struggle?** Read the run records. Wrong files, repeated mistakes, missing context, slow checks, flaky tests, unclear docs.
 5. **Choose at most three changes** with the highest payoff, and encode each in structure (principle 04): a test, a hook, a doc fix, a skill edit, a script, a checklist.
 6. **Make the changes** now, or write them as tickets with owners.
-7. **Record** the retro in `docs/estack/<topic>/retro.md`.
+7. **Record** the retro in `docs/arcstack/<topic>/retro.md`.
 
 Blameless, concrete, short. A retro with no change made is only a story.

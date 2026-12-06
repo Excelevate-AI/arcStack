@@ -14,6 +14,6 @@ Learn by building something you intend to throw away.
 3. **Isolate it:** `spikes/<name>/` (git-ignored) or a `spike/<name>` branch. Never on the default branch, never wired into production.
 4. **Time box it** (an hour or two). Skip tests, error handling and polish, except where they are the question.
 5. **Run it and observe;** write down what surprised you.
-6. **Decide:** throw away, or promote. Promoting carries the findings into `docs/estack/<topic>/evidence.md` and rebuilds properly under Feature or Product rules.
+6. **Decide:** throw away, or promote. Promoting carries the findings into `docs/arcstack/<topic>/evidence.md` and rebuilds properly under Feature or Product rules.
 
 Label it as a prototype in its README. Never ship prototype code.

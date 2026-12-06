@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Run state for long or unattended runs. Stored per worktree in .estack/run.json.
+// Run state for long or unattended runs. Stored per worktree in .arcstack/run.json.
 //   node run-state.mjs start --mode autonomous --max-iterations 200 --max-minutes 120 --max-repeat 3
 //   node run-state.mjs status
 //   node run-state.mjs stop
@@ -8,7 +8,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
-export const stateFile = (dir) => path.join(dir, '.estack', 'run.json');
+export const stateFile = (dir) => path.join(dir, '.arcstack', 'run.json');
 
 export function readState(dir) {
   try {
@@ -19,7 +19,7 @@ export function readState(dir) {
 }
 
 export function writeState(dir, state) {
-  mkdirSync(path.join(dir, '.estack'), { recursive: true });
+  mkdirSync(path.join(dir, '.arcstack'), { recursive: true });
   const tmp = stateFile(dir) + '.tmp';
   writeFileSync(tmp, JSON.stringify(state, null, 2));
   renameSync(tmp, stateFile(dir));

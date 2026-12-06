@@ -18,4 +18,4 @@ List what could break before you change it.
 6. **Decide the safeguards:** tests to add first, a feature flag, a staged rollout, a rollback path, a deprecation window.
 7. **Report:** a table of affected items and the plan to keep each safe. If an item is unknown, say so; do not assume zero.
 
-Output feeds Restructure and Ship jobs. Save to `docs/estack/<topic>/blast-radius.md` for Product changes.
+Output feeds Restructure and Ship jobs. Save to `docs/arcstack/<topic>/blast-radius.md` for Product changes.

@@ -38,4 +38,4 @@ The discover family: `discover-find-problems`, `discover-frame`, `idea-refine`, 
 `docs-and-adrs`, with `how` and `why` for facts and `unslop` for tone. Reads code, writes only docs.
 
 ## Tune
-Change estack itself: `write-skill`, `setup`, `automate-me`, `correct`, `no-prose`. Validate with `node scripts/check.mjs`. Protected paths (hooks, settings) change only with the owner's explicit approval inside this job.
+Change arcStack itself: `write-skill`, `setup`, `automate-me`, `correct`, `no-prose`. Validate with `node scripts/check.mjs`. Protected paths (hooks, settings) change only with the owner's explicit approval inside this job.
