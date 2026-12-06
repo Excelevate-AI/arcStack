@@ -1,0 +1,35 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validators, routing eval, catalogue and secret scan
+        run: node scripts/check.mjs
+      - name: Unit tests
+        run: node --test tests/*.test.mjs
+
+  fixture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The fixture must fail in exactly one place
+        run: |
+          pip install pytest
+          cd evals/fixtures/refund-service
+          set +e
+          python -m pytest -q > out.txt 2>&1
+          cat out.txt
+          grep -q "1 failed" out.txt

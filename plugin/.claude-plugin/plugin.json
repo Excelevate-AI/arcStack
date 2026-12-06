@@ -1,0 +1,7 @@
+{
+  "name": "estack",
+  "version": "1.0.0",
+  "description": "One flow for every software job, from a throwaway spike to a production system. A router, 77 skills, safety hooks and review agents.",
+  "license": "MIT",
+  "keywords": ["workflow", "skills", "tdd", "review", "discovery", "architecture", "shipping"]
+}
