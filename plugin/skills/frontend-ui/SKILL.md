@@ -8,7 +8,7 @@ metadata:
 # Frontend UI
 
 ## Before coding
-- **Collect references:** screenshots, existing components, the design system (`docs/estack/context/design.md`). Do not invent a style when one exists.
+- **Collect references:** screenshots, existing components, the design system (`docs/arcstack/context/design.md`). Do not invent a style when one exists.
 - For new UI with no system, **set the design system first** (colours, type, spacing, radii, states) in a file and reuse it.
 - For visual work, make **four or five variants** and lock one; do not average them.
 

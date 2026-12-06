@@ -1,16 +1,16 @@
 ---
-name: estack
-description: Router for any software job (build, fix, restructure, improve, understand, review, ship, decide, resume, document, tune). Use when the user types /estack or gives a multi-step engineering task that needs a plan of attack.
+name: arcstack
+description: Router for any software job (build, fix, restructure, improve, understand, review, ship, decide, resume, document, tune). Use when the user types /arcstack or gives a multi-step engineering task that needs a plan of attack.
 metadata:
   stage: meta
   tier: any
 ---
-# estack: the router
+# arcstack: the router
 
 One flow for any job. You make two choices, say them in one line, and run the right skills in order.
 
 ## Step 0: should you route at all?
-A single question, a one-line edit or an explicit tool command is **trivial**. Do it and print nothing extra. If `.estack/config.json` says `"router": "off"`, or the user typed `/estack off`, route nothing; every skill still works by name.
+A single question, a one-line edit or an explicit tool command is **trivial**. Do it and print nothing extra. If `.arcstack/config.json` says `"router": "off"`, or the user typed `/arcstack off`, route nothing; every skill still works by name.
 
 ## Step 1: choose a job type
 | Job | Typical request | Path (details: `playbooks/jobs.md`) |
@@ -25,7 +25,7 @@ A single question, a one-line edit or an explicit tool command is **trivial**. D
 | Decide | "is this idea worth it" | the discover family, venture-assessment, pricing-strategy |
 | Resume | "continue yesterday's work" | handoff or recall, then the job's own path |
 | Document | ADR, README, release notes | docs-and-adrs, how, why, unslop |
-| Tune | change estack itself | write-skill, setup, automate-me, correct |
+| Tune | change arcStack itself | write-skill, setup, automate-me, correct |
 
 A request with several jobs ("fix the login bug and tidy that module") is split into ordered jobs and run one after another, each with its own brief.
 
@@ -40,9 +40,9 @@ Raise the size by yourself (never lower it) when the work touches authentication
 ## Step 3: write the brief and say it
 Every job runs from a three-part brief: **goal, constraints, definition of done**. If the request lacks one, write it from the request and the repo. Then print exactly one line:
 
-`estack → <Job>, <Size>-size. Goal: …. Constraints: …. Done when: …. <what happens first>.`
+`arcstack → <Job>, <Size>-size. Goal: …. Constraints: …. Done when: …. <what happens first>.`
 
-Example: `estack → Fix, Feature-size. Goal: make test_refund_rounding pass. Constraints: do not edit tests. Done when: the full suite passes and the output is shown. I'll reproduce the failure first.`
+Example: `arcstack → Fix, Feature-size. Goal: make test_refund_rounding pass. Constraints: do not edit tests. Done when: the full suite passes and the output is shown. I'll reproduce the failure first.`
 
 ## Step 4: run one stage at a time
 `discover → align → define → design → build → verify → review → ship → learn`
@@ -58,9 +58,9 @@ Load the skill for the current stage, finish it, drop it, load the next. Model-i
 What changed. The evidence (command output, not your opinion). What is waiting on the owner. What you assumed. What comes next. Done is declared by an independent check such as an exit code, never by your own reading of the output.
 
 ## Other entry points
-- `/estack help`: list skills by stage and job; given a described situation, recommend a path.
-- `/estack spike|feature|product|auto <request>`: set the size explicitly.
-- First run in a repo with no `docs/estack/`: suggest `/estack:setup` once, in one line, and carry on with local-file defaults. Never block on setup.
+- `/arcstack help`: list skills by stage and job; given a described situation, recommend a path.
+- `/arcstack spike|feature|product|auto <request>`: set the size explicitly.
+- First run in a repo with no `docs/arcstack/`: suggest `/arcstack:setup` once, in one line, and carry on with local-file defaults. Never block on setup.
 - Every override of your job or size choice goes into the run record; it is a candidate routing test.
 
 ## References

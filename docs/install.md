@@ -9,8 +9,8 @@
 ## Marketplace
 
 ```text
-/plugin marketplace add Excelevate-AI/estack
-/plugin install estack@estack
+/plugin marketplace add Excelevate-AI/arcStack
+/plugin install arcstack@arcstack
 ```
 
 The repository may be private; the machine then needs Git credentials that can read it.
@@ -18,13 +18,13 @@ The repository may be private; the machine then needs Git credentials that can r
 ## From a local clone
 
 ```bash
-git clone https://github.com/Excelevate-AI/estack.git
-claude --plugin-dir ./estack/plugin
+git clone https://github.com/Excelevate-AI/arcStack.git
+claude --plugin-dir ./arcStack/plugin
 ```
 
 ## After installing
 
-Run `/estack:setup`. It reports what your machine has, asks a few questions with defaults, and proposes `AGENTS.md`, `docs/estack/recipe.json` and the context docs as diffs. It is safe to re-run.
+Run `/arcstack:setup`. It reports what your machine has, asks a few questions with defaults, and proposes `AGENTS.md`, `docs/arcstack/recipe.json` and the context docs as diffs. It is safe to re-run.
 
 ## Using the skills with another agent
 
@@ -32,12 +32,12 @@ Every skill is a folder with a `SKILL.md`. Other agents that read that format ca
 
 ## Collisions
 
-Some skill names (`plan`, `debug`, `simplify`, `code-review`) can collide with built-ins or other plugins. The namespaced form (`/estack:plan`) always works. `/estack:setup` prints any collisions it finds and never disables another plugin for you.
+Some skill names (`plan`, `debug`, `simplify`, `code-review`) can collide with built-ins or other plugins. The namespaced form (`/arcstack:plan`) always works. `/arcstack:setup` prints any collisions it finds and never disables another plugin for you.
 
 ## Uninstall
 
 ```text
-/plugin uninstall estack@estack
+/plugin uninstall arcstack@arcstack
 ```
 
-estack writes nothing into the plugin folder. Its files in your repo (`docs/estack/`, `.estack/`) stay until you delete them.
+arcStack writes nothing into the plugin folder. Its files in your repo (`docs/arcstack/`, `.arcstack/`) stay until you delete them.

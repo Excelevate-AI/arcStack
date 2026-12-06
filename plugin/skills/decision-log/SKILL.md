@@ -8,7 +8,7 @@ metadata:
 ---
 # Decision log
 
-A run that decides on the owner's behalf must be explainable afterwards. The log is local by default: `.estack/runs/<run-id>/decisions.tsv`. The owner can copy it to `docs/estack/runs/` to commit it.
+A run that decides on the owner's behalf must be explainable afterwards. The log is local by default: `.arcstack/runs/<run-id>/decisions.tsv`. The owner can copy it to `docs/arcstack/runs/` to commit it.
 
 ## Format (tab-separated, one line per entry)
 `time  kind  decision  reason  evidence  status`

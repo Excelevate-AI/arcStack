@@ -14,7 +14,7 @@ Guide someone through a long procedure without overwhelming them.
 3. **One step at a time:** say what the step is for, give the exact action (a command or a click path), say what success looks like, then wait.
 4. **Validate each step** before moving on: run the check, read the result, and say if it failed and why.
 5. **Offer a default** for each choice, and the reason.
-6. **Save progress** to a small file (`.estack/wizard/<name>.json`) so it can resume after a break.
+6. **Save progress** to a small file (`.arcstack/wizard/<name>.json`) so it can resume after a break.
 7. **Handle failure:** a plain explanation, the fix, and how to retry that step only.
 8. **Finish** with a summary of what was done, what was skipped, and what to do next.
 

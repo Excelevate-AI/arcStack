@@ -8,7 +8,7 @@ metadata:
 ---
 # Agent design
 
-Twelve stages, each ending in one written artifact. Technology (which model, framework, vector store) is chosen last, only after the artifacts exist. Save to `docs/estack/<topic>/agent/NN-name.md`.
+Twelve stages, each ending in one written artifact. Technology (which model, framework, vector store) is chosen last, only after the artifacts exist. Save to `docs/arcstack/<topic>/agent/NN-name.md`.
 
 | # | Stage | The artifact answers |
 |---|---|---|
@@ -33,4 +33,4 @@ Twelve stages, each ending in one written artifact. Technology (which model, fra
 - Answer each stage at three levels: what it does, how it is organised, what happens when it fails.
 
 ## Finish
-Assemble the design-review package (`${CLAUDE_PLUGIN_ROOT}/skills/estack/references/design-review.md`), get the owner's approval, then hand to `plan`.
+Assemble the design-review package (`${CLAUDE_PLUGIN_ROOT}/skills/arcstack/references/design-review.md`), get the owner's approval, then hand to `plan`.

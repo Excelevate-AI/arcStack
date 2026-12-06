@@ -8,7 +8,7 @@ metadata:
 ---
 # System design
 
-Work in this order; each step is a short written section in `docs/estack/<topic>/system.md`.
+Work in this order; each step is a short written section in `docs/arcstack/<topic>/system.md`.
 
 1. **Requirements:** functional, non-functional (numbers), the primary user flow, and explicit non-goals.
 2. **High-level diagram** of zones: clients, application, identity and billing, real-time, data and background jobs, external services.

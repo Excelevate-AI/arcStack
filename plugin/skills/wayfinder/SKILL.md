@@ -16,6 +16,6 @@ Find a path through work that no single session can hold.
 4. **Order** by dependency and risk; put the foundation first, then the riskiest slice.
 5. **For each scope write:** the goal, the entry point (files, docs to read), the exit check, and what to hand to the next scope.
 6. **Mark checkpoints** where the owner should look, and where the plan should be re-examined.
-7. **Save** to `docs/estack/<topic>/path.md`. Each scope becomes a stacked PR.
+7. **Save** to `docs/arcstack/<topic>/path.md`. Each scope becomes a stacked PR.
 
-At each scope's end, update the path file with what changed, then `/estack:handoff` to the next session.
+At each scope's end, update the path file with what changed, then `/arcstack:handoff` to the next session.

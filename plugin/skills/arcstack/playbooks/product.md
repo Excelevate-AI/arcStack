@@ -2,7 +2,7 @@
 
 A new product, or anything high-stakes or long-lived. Two human gates, and nothing is built before the first.
 
-**Foundation (once per project).** Context docs under `docs/estack/context/`: `prd.md`, `tech-stack.md`, `design.md`, `architecture.md`, `conventions.md`, plus `GLOSSARY.md` at the root. `/estack:setup` scaffolds them. Keep `AGENTS.md` a short index that says which doc to read when.
+**Foundation (once per project).** Context docs under `docs/arcstack/context/`: `prd.md`, `tech-stack.md`, `design.md`, `architecture.md`, `conventions.md`, plus `GLOSSARY.md` at the root. `/arcstack:setup` scaffolds them. Keep `AGENTS.md` a short index that says which doc to read when.
 
 **Flow**
 1. **Discover** (skip if the problem is already validated): `discover`, `venture-assessment`, `smoke-test`, `pricing-strategy`. These need real people; they are never run autonomously.

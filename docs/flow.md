@@ -34,7 +34,7 @@ Stages are the path for a *build* job. Other jobs take shorter paths made of the
 | Decide | "is this idea worth it" | the discover family, `pricing-strategy` |
 | Resume | "continue yesterday's work" | `handoff` or `recall`, then the job's own path |
 | Document | an ADR, README, release notes | `docs-and-adrs` with `how` and `why` for facts |
-| Tune | change estack itself | `write-skill`, `setup`, `automate-me`, `correct` |
+| Tune | change arcStack itself | `write-skill`, `setup`, `automate-me`, `correct` |
 
 A request holding several jobs is split into ordered jobs, each with its own brief.
 
@@ -59,14 +59,14 @@ Every job ends with the same five lines: what changed, the evidence, what is wai
 Specs, plans and tickets are plain markdown by default:
 
 ```
-docs/estack/context/    prd.md tech-stack.md design.md architecture.md conventions.md
-docs/estack/<topic>/    spec.md plan.md evidence.md tickets/NN-slug.md
+docs/arcstack/context/    prd.md tech-stack.md design.md architecture.md conventions.md
+docs/arcstack/<topic>/    spec.md plan.md evidence.md tickets/NN-slug.md
 docs/adr/               architecture decision records
 GLOSSARY.md             the project's vocabulary
-.estack/                git-ignored machine state: config, run state, run records, decision log
+.arcstack/                git-ignored machine state: config, run state, run records, decision log
 ```
 
-`/estack:setup` can switch tickets to GitHub Issues instead. `AGENTS.md` stays a short index that says which doc to read when.
+`/arcstack:setup` can switch tickets to GitHub Issues instead. `AGENTS.md` stays a short index that says which doc to read when.
 
 ## Product build order
 

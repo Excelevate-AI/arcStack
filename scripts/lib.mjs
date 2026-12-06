@@ -12,7 +12,7 @@ export const TIERS = ['spike', 'feature', 'product', 'any', 'opt'];
 export const JOBS = ['Build', 'Fix', 'Restructure', 'Improve', 'Understand', 'Review', 'Ship', 'Decide', 'Resume', 'Document', 'Tune'];
 export const SIZES = ['Spike', 'Feature', 'Product'];
 
-// Parses the small frontmatter subset estack uses: flat keys plus one `metadata:` map.
+// Parses the small frontmatter subset arcstack uses: flat keys plus one `metadata:` map.
 export function parseFrontmatter(text) {
   const m = text.match(/^---\n([\s\S]*?)\n---\n?/);
   if (!m) return { data: null, body: text };

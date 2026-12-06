@@ -15,4 +15,4 @@ metadata:
 5. **State the assumptions** that must hold, each marked provisional, with the cheapest way to check it.
 6. **Write the one-pager:** problem, person, solution in two sentences, the first thing to build, what is out of scope, and the riskiest assumption.
 
-Output `docs/estack/discover/idea.md`. If the idea is a product, continue with `/estack:discover`; if it is a small build, hand off to `spec`.
+Output `docs/arcstack/discover/idea.md`. If the idea is a product, continue with `/arcstack:discover`; if it is a small build, hand off to `spec`.

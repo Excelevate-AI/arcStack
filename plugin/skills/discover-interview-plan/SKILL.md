@@ -17,7 +17,7 @@ metadata:
    - what they would pay or give up to fix it, and what they already pay,
    - what they wish had been asked.
 4. **Avoid:** leading questions, pitching, "would you use...", hypothetical futures.
-5. **Capture:** one notes file per interview in `.estack/discover/interviews/`, verbatim quotes in quotation marks, observations separate.
+5. **Capture:** one notes file per interview in `.arcstack/discover/interviews/`, verbatim quotes in quotation marks, observations separate.
 6. **Kill criteria:** write now what result would make the owner stop or change direction (for example, fewer than 3 of 6 had the problem in the last month).
 
-Output `docs/estack/discover/interview-plan.md`.
+Output `docs/arcstack/discover/interview-plan.md`.

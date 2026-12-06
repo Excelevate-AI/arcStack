@@ -15,7 +15,7 @@ Quality depends on what is in the window and how it is ordered.
 4. **Pin the owner's prohibitions and constraints** and restate them at each stage boundary so they survive summarising.
 5. **Re-read files you edited** after a long time or after a tool changed them; do not trust your memory of them.
 6. **Summarise into files:** long outputs, plans and findings go to disk; keep a pointer.
-7. **Fresh session at a size you have measured.** Quality falls as sessions grow; find your threshold, and cut work into scopes (suggest `/estack:wayfinder`) rather than one long run. Suggest `/estack:handoff` between sessions.
+7. **Fresh session at a size you have measured.** Quality falls as sessions grow; find your threshold, and cut work into scopes (suggest `/arcstack:wayfinder`) rather than one long run. Suggest `/arcstack:handoff` between sessions.
 8. **Do not change the model or effort mid-session;** it wastes cached context.
 9. **Two-session pattern:** a thinking session ends by writing a precise brief; a new session starts clean and implements.
 

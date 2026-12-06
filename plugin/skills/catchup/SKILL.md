@@ -15,6 +15,6 @@ metadata:
    - **What needs you**, each with the exact command or link.
    - **What changed shape:** a Mermaid diagram if structure changed.
    - **Risks and open questions.**
-4. Offer a longer version as an HTML or Markdown file in `docs/estack/runs/` only if asked.
+4. Offer a longer version as an HTML or Markdown file in `docs/arcstack/runs/` only if asked.
 
 Facts only: link to commits and PRs; do not narrate effort.

@@ -9,7 +9,7 @@ metadata:
 
 Code is a liability; removing it is work that must be planned.
 
-1. **Decide to retire it,** with the reason and a date. List callers and data (the owner can run `/estack:blast-radius` for a full map).
+1. **Decide to retire it,** with the reason and a date. List callers and data (the owner can run `/arcstack:blast-radius` for a full map).
 2. **Build the replacement first** and make it the default for new code.
 3. **Announce:** changelog, docs, warnings in logs or responses, and a direct note to known users, with the removal date.
 4. **Migrate callers** one by one, in small PRs, proving each still works. Provide a codemod or guide for external users.

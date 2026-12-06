@@ -1,6 +1,6 @@
 [
-  { "prompt": "/estack build me a login page and fix the signup bug", "expect": "estack" },
-  { "prompt": "route this engineering job: what kind of job is it and how big", "expect": "estack" },
+  { "prompt": "/arcstack build me a login page and fix the signup bug", "expect": "arcstack" },
+  { "prompt": "route this engineering job: what kind of job is it and how big", "expect": "arcstack" },
   { "prompt": "which engineering principle applies when choosing between two designs", "expect": "principles" },
   { "prompt": "give me the one-rule principle about proving it works", "expect": "principles" },
   { "prompt": "implement the discount logic test-first, red green refactor", "expect": "tdd" },
@@ -58,7 +58,7 @@
   { "prompt": "walk me through this long setup one step at a time", "expect": "wizard" },
   { "prompt": "guide the user step by step through the configuration with validation", "expect": "wizard" },
 
-  { "prompt": "what is the capital of France", "not": "estack" },
+  { "prompt": "what is the capital of France", "not": "arcstack" },
   { "prompt": "fix the typo in the README title", "not": "tdd" },
   { "prompt": "rename this variable", "not": "architect" },
   { "prompt": "compose a poem about autumn leaves", "not": "write-skill" },

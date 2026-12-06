@@ -18,6 +18,6 @@ For logic where example tests cannot cover the interleavings: concurrency, workf
 4. **Check with a model checker** (TLC for TLA+; a statechart tool). It needs a Java runtime and downloads on first use; say so before running anything and ask first.
 5. **Read counterexamples** carefully: each is a real interleaving. Fix the design, not the model.
 6. **Map the model to the code:** name each transition in the code, and add tests for the traces the checker found.
-7. Save the model and results in `docs/estack/<topic>/model/`.
+7. Save the model and results in `docs/arcstack/<topic>/model/`.
 
 A model proves the design, not the code. Say so.

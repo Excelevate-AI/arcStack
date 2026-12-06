@@ -8,7 +8,7 @@
 | **Ask first** | Needs your approval, in every size including Autonomous | Merge; deploy; delete outside the working tree; spend money; change credentials or permissions; message people; run unpinned packages |
 | **Never** | Refused however the request is phrased | Push to the default branch; force-push; read credentials; run downloaded text through a shell; change branch protection, hooks or permissions; `sudo`; publish packages; destructive infrastructure or database commands |
 
-The full matrix is `plugin/skills/estack/references/permissions.md`. Only you changing the configuration, with the change recorded, lifts a prohibition.
+The full matrix is `plugin/skills/arcstack/references/permissions.md`. Only you changing the configuration, with the change recorded, lifts a prohibition.
 
 ## Rules that apply everywhere
 
@@ -27,7 +27,7 @@ When you step away: the run keeps a decision log, never widens permissions, and 
 
 ## Merge when confident (opt-in, off by default)
 
-Merging stays ask-first unless you turn this on per repo in `/estack:setup`. When on, a merge happens only if **all** of these hold:
+Merging stays ask-first unless you turn this on per repo in `/arcstack:setup`. When on, a merge happens only if **all** of these hold:
 
 1. CI is green.
 2. Verification evidence is attached.
@@ -35,8 +35,8 @@ Merging stays ask-first unless you turn this on per repo in `/estack:setup`. Whe
 4. The diff touches no mission-critical area (auth, payments or billing, schema and migrations, user data, permissions).
 5. The agent's own report lists nothing unverified.
 
-`setup` refuses to enable it unless a read-only check shows branch protection with required status checks on the default branch. estack never changes branch protection.
+`setup` refuses to enable it unless a read-only check shows branch protection with required status checks on the default branch. arcStack never changes branch protection.
 
 ## Honest limits
 
-Hooks are a regex-level backstop, not a sandbox: a determined command can evade a pattern. Prompt injection cannot be fully prevented by rules. The mitigations are least privilege, approval integrity, deny rules, narrower sub-agent permissions and a disposable environment. For any unattended run with full access, use a disposable environment or the host's auto-approval mode, and add the `permissions.deny` snippet that `/estack:setup` prints.
+Hooks are a regex-level backstop, not a sandbox: a determined command can evade a pattern. Prompt injection cannot be fully prevented by rules. The mitigations are least privilege, approval integrity, deny rules, narrower sub-agent permissions and a disposable environment. For any unattended run with full access, use a disposable environment or the host's auto-approval mode, and add the `permissions.deny` snippet that `/arcstack:setup` prints.

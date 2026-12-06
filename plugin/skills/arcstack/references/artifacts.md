@@ -4,16 +4,16 @@ The only interface between `spec`, `plan` and `implement`, so storage can change
 
 ## Default: local markdown
 ```
-docs/estack/context/        prd.md tech-stack.md design.md architecture.md conventions.md
-docs/estack/<topic>/        spec.md plan.md evidence.md tickets/NN-slug.md
+docs/arcstack/context/        prd.md tech-stack.md design.md architecture.md conventions.md
+docs/arcstack/<topic>/        spec.md plan.md evidence.md tickets/NN-slug.md
 docs/adr/NNNN-title.md      decisions
 GLOSSARY.md                 project vocabulary (repo root)
-.estack/                    git-ignored machine state: config.json, run.json, runs/<id>/log.jsonl, decision log
+.arcstack/                    git-ignored machine state: config.json, run.json, runs/<id>/log.jsonl, decision log
 ```
-Spikes write nothing until promoted. Nothing estack writes goes into the plugin folder.
+Spikes write nothing until promoted. Nothing arcStack writes goes into the plugin folder.
 
 ## Optional tracker
-`/estack:setup` can switch tickets to GitHub Issues (or another tracker). `spec`, `plan`, `triage` and `implement` then read and publish there through `gh`.
+`/arcstack:setup` can switch tickets to GitHub Issues (or another tracker). `spec`, `plan`, `triage` and `implement` then read and publish there through `gh`.
 
 ## Frontmatter
 Every artifact starts with:

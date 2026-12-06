@@ -20,7 +20,7 @@ Decide whether something is worth building before building it. This is a convers
 7. `discover-stress-test`: attack the conclusion.
 8. Decide: build, change, or stop. Optionally `venture-assessment`, `smoke-test`, `pricing-strategy`.
 
-Each step is a separate skill. Read the one for the current step, finish it, then move on; tell the user to run `/estack:<name>` for the next if they want to drive. Keep raw interview notes git-ignored (`.estack/discover/`); commit only synthesised findings under `docs/estack/discover/`.
+Each step is a separate skill. Read the one for the current step, finish it, then move on; tell the user to run `/arcstack:<name>` for the next if they want to drive. Keep raw interview notes git-ignored (`.arcstack/discover/`); commit only synthesised findings under `docs/arcstack/discover/`.
 
 ## Rules (shared by the whole family)
 - **No evidence, no claim.** Every finding points to a quote or a number from a named source.
@@ -31,4 +31,4 @@ Each step is a separate skill. Read the one for the current step, finish it, the
 - Be ready to recommend stopping. A clear "do not build this" is a good outcome.
 
 ## Done when
-The owner has a one-page decision (`docs/estack/discover/decision.md`): the problem, who has it, the evidence, the strongest objection, and the call.
+The owner has a one-page decision (`docs/arcstack/discover/decision.md`): the problem, who has it, the evidence, the strongest objection, and the call.

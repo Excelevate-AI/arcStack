@@ -18,4 +18,4 @@ Keep the owner's attention on what matters.
    - **Can be dropped:** stale work worth closing.
 3. **Recommend** the top three actions for the week and the cost of each delay.
 4. **Keep facts only:** link to the artifact; never invent status you did not verify.
-5. Save to `docs/estack/runs/brief-<date>.md` if the owner wants a record.
+5. Save to `docs/arcstack/runs/brief-<date>.md` if the owner wants a record.

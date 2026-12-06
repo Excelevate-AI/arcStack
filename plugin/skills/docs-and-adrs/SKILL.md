@@ -31,4 +31,4 @@ Examples that run, error cases, and what is guaranteed. Generate from types wher
 - Lead with the point; use the reader's words; one idea per sentence (principle 15).
 - Keep docs next to the code they describe and update them in the same PR.
 - Release notes say what changed for the user, and what they must do.
-- Facts come from the code, not memory (the owner can run `/estack:how` and `/estack:why`); suggest `/estack:unslop` on the result.
+- Facts come from the code, not memory (the owner can run `/arcstack:how` and `/arcstack:why`); suggest `/arcstack:unslop` on the result.

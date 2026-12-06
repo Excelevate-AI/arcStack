@@ -1,5 +1,5 @@
 node_modules/
-.estack/
+.arcstack/
 spikes/
 __pycache__/
 .pytest_cache/
