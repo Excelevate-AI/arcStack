@@ -9,7 +9,7 @@
 ## Marketplace
 
 ```text
-/plugin marketplace add Excelevate-AI/estack
+/plugin marketplace add Excelevate-AI/arcStack
 /plugin install arcstack@arcstack
 ```
 
@@ -18,8 +18,8 @@ The repository may be private; the machine then needs Git credentials that can r
 ## From a local clone
 
 ```bash
-git clone https://github.com/Excelevate-AI/estack.git
-claude --plugin-dir ./estack/plugin
+git clone https://github.com/Excelevate-AI/arcStack.git
+claude --plugin-dir ./arcStack/plugin
 ```
 
 ## After installing

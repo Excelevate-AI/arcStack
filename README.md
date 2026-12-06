@@ -20,7 +20,7 @@ It is for anyone building software with an agent: solo developers, teams, and pe
 ## Install
 
 ```text
-/plugin marketplace add Excelevate-AI/estack
+/plugin marketplace add Excelevate-AI/arcStack
 /plugin install arcstack@arcstack
 ```
 
